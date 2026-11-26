@@ -14,6 +14,8 @@
 !docs/images/thesis_cover.jpg
 !docs/images/thesis_back_cover.jpg
 !docs/*/images/ch*.jpg
+!images/Okaro_stonepile1.jpg
+!docs/images/Okaro_stonepile1.jpg
 *.jpeg
 *.JPEG
 *.mp4
